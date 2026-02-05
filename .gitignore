@@ -1,0 +1,15 @@
+node_modules
+dist
+.DS_Store
+server/public
+vite.config.ts.*
+*.tar.gz
+.env
+temp_repo
+*_output.txt
+tsc_output.txt
+build_output.txt
+attached_assets
+.replit
+.local
+*.log
